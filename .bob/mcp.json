@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "dio-trilhas": {
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/dio_explore/mcp/build/index.js"
+      ],
+      "env": {
+        "DIO_DATA_PATH": "${workspaceFolder}/dio_explore/data/trilhas_dio.json",
+        "DIO_API_KEY": "${env:DIO_API_KEY}"
+      }
+    }
+  }
+}

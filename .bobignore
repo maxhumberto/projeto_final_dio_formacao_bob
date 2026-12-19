@@ -1,0 +1,21 @@
+# ==============================================
+# .bobignore — DIO Explore Project
+# Arquivos e pastas ignorados pelo Bob
+# ==============================================
+
+# Dependencias de pacotes
+node_modules/
+
+# Variaveis de ambiente (segredos)
+.env
+.env.*
+*.env
+
+# Cache de progresso
+data/cache-progresso/
+
+# Certificados emitidos
+docs/certificados-emitidos/
+
+# Arquivos temporarios
+*.tmp

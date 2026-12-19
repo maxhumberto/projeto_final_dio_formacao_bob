@@ -1,0 +1,33 @@
+﻿# Dependencias Node.js
+node_modules/
+
+# Build compilado do MCP Server (gerado por npm run build)
+dio_explore/mcp/build/
+
+# Variaveis de ambiente (segredos)
+.env
+.env.*
+*.env
+
+# Cache e temporarios
+*.tmp
+*.log
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Cobertura de codigo
+htmlcov/
+.coverage
+coverage.xml
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

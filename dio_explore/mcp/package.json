@@ -1,0 +1,40 @@
+{
+  "name": "dio-trilhas-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for DIO learning tracks — exposes tools for /trilha, /desafio and /certificado via API/SSO/HTTPS",
+  "type": "module",
+  "main": "./build/index.js",
+  "bin": {
+    "dio-trilhas-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "start": "node build/index.js",
+    "dev": "node --watch build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "keywords": [
+    "mcp",
+    "dio",
+    "trilhas",
+    "learning",
+    "spring-boot",
+    "java"
+  ],
+  "author": "DIO - Digital Innovation One",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,89 @@
+======================================================================
+  RELATÓRIO DE TESTES UNITÁRIOS — DIO Slash Commands
+  Projeto: projeto_final_dio_formacao_bob
+======================================================================
+  Data/Hora início : 18/12/2026 22:09:54
+  Data/Hora fim    : 18/12/2026 22:09:54
+  Duração          : 0.015s
+======================================================================
+
+  RESULTADO GERAL
+  Total de testes  : 41
+  Passou           : 41
+  Falhou           : 0
+  Erros            : 0
+  Ignorados        : 0
+  Cobertura        : 100.0%
+  Status           : ✅ APROVADO
+
+======================================================================
+  DETALHAMENTO POR SUITE
+======================================================================
+
+  SUITE 1 — Infraestrutura / Arquivos do Projeto
+  ─────────────────────────────────────────────────────────────────
+  [✔] PASS   test_comando_certificado_existe
+  [✔] PASS   test_comando_certificado_tem_frontmatter
+  [✔] PASS   test_comando_desafio_existe
+  [✔] PASS   test_comando_desafio_tem_frontmatter
+  [✔] PASS   test_comando_trilha_existe
+  [✔] PASS   test_comando_trilha_tem_frontmatter
+  [✔] PASS   test_data_file_e_json_valido
+  [✔] PASS   test_data_file_existe
+  [✔] PASS   test_estrutura_raiz_do_json
+  [✔] PASS   test_total_trilhas_coerente
+  Subtotal: 10/10 aprovados
+
+  SUITE 2 — Comando /trilha (Java)
+  ─────────────────────────────────────────────────────────────────
+  [✔] PASS   test_busca_case_insensitive
+  [✔] PASS   test_busca_java_retorna_resultados
+  [✔] PASS   test_busca_tecnologia_inexistente_retorna_vazio
+  [✔] PASS   test_plano_estudos_contem_nome
+  [✔] PASS   test_plano_estudos_contem_secao_badges
+  [✔] PASS   test_plano_estudos_contem_secao_lives
+  [✔] PASS   test_plano_estudos_contem_tecnologia
+  [✔] PASS   test_trilha_java_campos_obrigatorios
+  [✔] PASS   test_trilha_java_carga_horaria_positiva
+  [✔] PASS   test_trilha_java_certificado_habilitado
+  [✔] PASS   test_trilha_java_encontrada
+  [✔] PASS   test_trilha_java_tem_badges
+  [✔] PASS   test_trilha_java_tem_lives
+  [✔] PASS   test_trilha_java_xp_positivo
+  Subtotal: 14/14 aprovados
+
+  SUITE 3 — Comando /desafio (Java · Intermediário)
+  ─────────────────────────────────────────────────────────────────
+  [✔] PASS   test_arquivo_comando_desafio_tem_casos_de_teste
+  [✔] PASS   test_arquivo_comando_desafio_tem_placeholder_arguments
+  [✔] PASS   test_arquivo_comando_desafio_tem_secao_enunciado
+  [✔] PASS   test_desafio_badge_epico_ou_raro_disponivel
+  [✔] PASS   test_desafio_nivel_intermediario
+  [✔] PASS   test_desafio_xp_coerente_com_nivel
+  [✔] PASS   test_trilha_java_esta_disponivel_para_desafio
+  Subtotal: 7/7 aprovados
+
+  SUITE 4 — Comando /certificado (Humberto Silva · Java)
+  ─────────────────────────────────────────────────────────────────
+  [✔] PASS   test_arquivo_comando_certificado_tem_estrutura_ascii
+  [✔] PASS   test_arquivo_comando_certificado_tem_placeholder_arguments
+  [✔] PASS   test_certificado_contem_carga_horaria
+  [✔] PASS   test_certificado_contem_codigo_unico
+  [✔] PASS   test_certificado_contem_data_emissao
+  [✔] PASS   test_certificado_contem_nome_aluno
+  [✔] PASS   test_certificado_contem_nome_trilha
+  [✔] PASS   test_certificado_contem_xp
+  [✔] PASS   test_codigo_certificado_formato_correto
+  [✔] PASS   test_codigo_certificado_nome_curto
+  Subtotal: 10/10 aprovados
+
+======================================================================
+  SAÍDAS GERADAS
+======================================================================
+  → dio_explore/tests/results/desafio_java_intermediario.md
+  → dio_explore/tests/results/certificado_humberto_java.md
+  → dio_explore/tests/results/relatorio_testes_20261218_220954.txt
+
+======================================================================
+  FIM DO RELATÓRIO
+======================================================================

@@ -1,0 +1,721 @@
+{
+  "plataforma": "DIO - Digital Innovation One",
+  "url": "https://web.dio.me/home",
+  "ultima_atualizacao": "2026-12-19",
+  "total_trilhas": 30,
+  "trilhas": [
+    {
+      "id": 1,
+      "nome": "Fundamentos de Python para Iniciantes",
+      "tecnologia": "Python",
+      "nivel": "Básico",
+      "numero_de_modulos": 6,
+      "xp_total": 2400,
+      "carga_horaria_total_horas": 18,
+      "badges_disponiveis": [
+        { "nome": "Python Starter", "tipo": "conclusao", "raridade": "comum" },
+        { "nome": "Lógica Pythonica", "tipo": "desafio", "raridade": "incomum" }
+      ],
+      "promocoes": [
+        { "descricao": "50% OFF na assinatura Pro ao concluir esta trilha", "validade": "2027-03-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Introdução ao Python com a comunidade", "data": "2027-01-10", "horario": "19:00", "instrutor": "Ana Souza" },
+        { "titulo": "Desafios de lógica ao vivo", "data": "2027-02-05", "horario": "20:00", "instrutor": "Carlos Lima" }
+      ],
+      "descricao": "Trilha completa para quem nunca programou. Cobre variáveis, estruturas de controle, funções, listas e introdução a orientação a objetos.",
+      "certificado": true
+    },
+    {
+      "id": 2,
+      "nome": "Desenvolvimento Web Full Stack com JavaScript",
+      "tecnologia": "JavaScript / Node.js / React",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 12,
+      "xp_total": 7200,
+      "carga_horaria_total_horas": 60,
+      "badges_disponiveis": [
+        { "nome": "JS Hero", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "React Master", "tipo": "desafio", "raridade": "raro" },
+        { "nome": "API Builder", "tipo": "projeto", "raridade": "raro" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso gratuito ao bootcamp parceiro XP Inc ao completar 70% da trilha", "validade": "2027-06-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Construindo uma SPA com React do zero", "data": "2027-01-20", "horario": "19:30", "instrutor": "Fernanda Costa" },
+        { "titulo": "Node.js + Express: APIs RESTful na prática", "data": "2027-02-14", "horario": "20:00", "instrutor": "Rafael Alves" },
+        { "titulo": "Deploy full stack na Vercel e Railway", "data": "2027-03-01", "horario": "19:00", "instrutor": "Fernanda Costa" }
+      ],
+      "descricao": "Do HTML ao deploy. Aprenda HTML5, CSS3, JavaScript ES6+, React, Node.js, Express e banco de dados relacional com PostgreSQL.",
+      "certificado": true
+    },
+    {
+      "id": 3,
+      "nome": "Machine Learning com Python e Scikit-learn",
+      "tecnologia": "Python / Scikit-learn / Pandas",
+      "nivel": "Avançado",
+      "numero_de_modulos": 10,
+      "xp_total": 8500,
+      "carga_horaria_total_horas": 55,
+      "badges_disponiveis": [
+        { "nome": "Data Scientist Initiate", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Model Trainer", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "Kaggle Competitor", "tipo": "projeto", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "Certificado premium reconhecido pela parceira Itaú Unibanco", "validade": "2027-12-31" },
+        { "descricao": "30% OFF em cursos de Deep Learning", "validade": "2027-04-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Regressão Linear explicada visualmente", "data": "2027-01-15", "horario": "20:00", "instrutor": "Dra. Priya Mendes" },
+        { "titulo": "Feature Engineering com Pandas", "data": "2027-02-22", "horario": "19:00", "instrutor": "João Ferreira" }
+      ],
+      "descricao": "Cobertura completa de ML supervisionado e não supervisionado: regressão, classificação, clustering, pipelines e validação cruzada.",
+      "certificado": true
+    },
+    {
+      "id": 4,
+      "nome": "DevOps e CI/CD com GitHub Actions e Docker",
+      "tecnologia": "Docker / GitHub Actions / Kubernetes",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 9,
+      "xp_total": 6300,
+      "carga_horaria_total_horas": 45,
+      "badges_disponiveis": [
+        { "nome": "Container Captain", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "Pipeline Pro", "tipo": "desafio", "raridade": "raro" }
+      ],
+      "promocoes": [
+        { "descricao": "Voucher de USD 150 em créditos AWS para laboratórios práticos", "validade": "2027-05-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Docker Compose na prática: multi-container apps", "data": "2027-01-28", "horario": "19:00", "instrutor": "Marcos Oliveira" },
+        { "titulo": "GitHub Actions do zero: workflow completo", "data": "2027-03-10", "horario": "20:00", "instrutor": "Larissa Pereira" }
+      ],
+      "descricao": "Aprenda a containerizar aplicações, criar pipelines de CI/CD e orquestrar serviços com Kubernetes em ambientes reais.",
+      "certificado": true
+    },
+    {
+      "id": 5,
+      "nome": "Cloud Computing com AWS",
+      "tecnologia": "Amazon Web Services",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 11,
+      "xp_total": 7700,
+      "carga_horaria_total_horas": 52,
+      "badges_disponiveis": [
+        { "nome": "AWS Cloud Practitioner DIO", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "S3 & EC2 Expert", "tipo": "desafio", "raridade": "incomum" },
+        { "nome": "Serverless Architect", "tipo": "projeto", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "Preparatório gratuito para o exame AWS Cloud Practitioner", "validade": "2027-08-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "EC2, S3 e IAM em 1 hora", "data": "2027-02-08", "horario": "19:30", "instrutor": "Thiago Nunes" },
+        { "titulo": "Lambda + API Gateway: serverless na prática", "data": "2027-03-20", "horario": "20:00", "instrutor": "Thiago Nunes" }
+      ],
+      "descricao": "Preparação completa para trabalhar com a nuvem da Amazon: EC2, S3, RDS, Lambda, IAM, VPC, CloudFormation e muito mais.",
+      "certificado": true
+    },
+    {
+      "id": 6,
+      "nome": "Inteligência Artificial Generativa com LLMs",
+      "tecnologia": "Python / LangChain / OpenAI API",
+      "nivel": "Avançado",
+      "numero_de_modulos": 8,
+      "xp_total": 9000,
+      "carga_horaria_total_horas": 48,
+      "badges_disponiveis": [
+        { "nome": "Prompt Engineer", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "LLM Integrator", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "AI App Builder", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "Créditos de USD 20 na OpenAI API para projetos da trilha", "validade": "2027-06-30" },
+        { "descricao": "Acesso antecipado ao curso de Agentes Autônomos com CrewAI", "validade": "2027-09-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Engenharia de Prompt: do básico ao avançado", "data": "2027-01-25", "horario": "20:00", "instrutor": "Dr. Samuel Faria" },
+        { "titulo": "Construindo um RAG com LangChain e Chroma", "data": "2027-02-28", "horario": "19:30", "instrutor": "Dr. Samuel Faria" },
+        { "titulo": "Fine-tuning de LLMs com LoRA e Hugging Face", "data": "2027-04-05", "horario": "20:00", "instrutor": "Beatriz Carvalho" }
+      ],
+      "descricao": "Domine os fundamentos e a prática de IA Generativa: prompting, embeddings, RAG, agentes, fine-tuning e deploy de aplicações com LLMs.",
+      "certificado": true
+    },
+    {
+      "id": 7,
+      "nome": "Banco de Dados SQL e NoSQL",
+      "tecnologia": "PostgreSQL / MongoDB / Redis",
+      "nivel": "Básico",
+      "numero_de_modulos": 7,
+      "xp_total": 3500,
+      "carga_horaria_total_horas": 28,
+      "badges_disponiveis": [
+        { "nome": "SQL Fundamentals", "tipo": "conclusao", "raridade": "comum" },
+        { "nome": "NoSQL Explorer", "tipo": "desafio", "raridade": "incomum" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso gratuito ao lab de tuning de queries no PostgreSQL", "validade": "2027-04-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "SQL do zero ao JOIN complexo", "data": "2027-01-18", "horario": "19:00", "instrutor": "Patricia Lemos" },
+        { "titulo": "MongoDB na prática: modelagem de documentos", "data": "2027-03-05", "horario": "20:00", "instrutor": "Patricia Lemos" }
+      ],
+      "descricao": "Aprenda modelagem relacional, SQL avançado com PostgreSQL, introdução ao NoSQL com MongoDB e caching com Redis.",
+      "certificado": true
+    },
+    {
+      "id": 8,
+      "nome": "Desenvolvimento Mobile com Flutter",
+      "tecnologia": "Flutter / Dart",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 10,
+      "xp_total": 6800,
+      "carga_horaria_total_horas": 50,
+      "badges_disponiveis": [
+        { "nome": "Flutter Apprentice", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "Dart Ninja", "tipo": "desafio", "raridade": "raro" },
+        { "nome": "App Publisher", "tipo": "projeto", "raridade": "raro" }
+      ],
+      "promocoes": [
+        { "descricao": "Publicação gratuita de um app na Google Play Store via parceiro", "validade": "2027-07-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Seu primeiro app Flutter em 90 minutos", "data": "2027-02-10", "horario": "19:30", "instrutor": "Diego Martins" },
+        { "titulo": "Estado global com Riverpod no Flutter", "data": "2027-03-25", "horario": "20:00", "instrutor": "Diego Martins" }
+      ],
+      "descricao": "Construa apps iOS e Android com um único código-base usando Flutter e Dart, incluindo integração com APIs e Firebase.",
+      "certificado": true
+    },
+    {
+      "id": 9,
+      "nome": "Segurança da Informação e Ethical Hacking",
+      "tecnologia": "Kali Linux / Python / Metasploit",
+      "nivel": "Avançado",
+      "numero_de_modulos": 11,
+      "xp_total": 9500,
+      "carga_horaria_total_horas": 65,
+      "badges_disponiveis": [
+        { "nome": "Security Analyst", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Penetration Tester", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "CTF Champion", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso a laboratórios de hacking em ambientes isolados por 6 meses", "validade": "2027-09-30" }
+      ],
+      "acesso_vitalicio": false,
+      "lives_ao_vivo": [
+        { "titulo": "OWASP Top 10: vulnerabilidades mais comuns", "data": "2027-01-22", "horario": "20:00", "instrutor": "Igor Rezende" },
+        { "titulo": "Pentest Web com Burp Suite", "data": "2027-02-19", "horario": "19:30", "instrutor": "Igor Rezende" },
+        { "titulo": "Capturando a flag: CTF ao vivo com a galera", "data": "2027-04-12", "horario": "20:00", "instrutor": "Camila Santos" }
+      ],
+      "descricao": "Aprenda defesa e ataque: redes, criptografia, pentest web, engenharia social, forense digital e preparação para certificações de segurança.",
+      "certificado": true
+    },
+    {
+      "id": 10,
+      "nome": "Engenharia de Dados com Apache Spark e Kafka",
+      "tecnologia": "Apache Spark / Kafka / Python",
+      "nivel": "Avançado",
+      "numero_de_modulos": 9,
+      "xp_total": 8800,
+      "carga_horaria_total_horas": 58,
+      "badges_disponiveis": [
+        { "nome": "Data Engineer Initiate", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Stream Processor", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "Big Data Architect", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "Simulado gratuito para a certificação Databricks Associate", "validade": "2027-10-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Spark SQL: consultas em petabytes", "data": "2027-02-02", "horario": "20:00", "instrutor": "Rodrigo Campos" },
+        { "titulo": "Kafka do zero: produtores e consumidores", "data": "2027-03-18", "horario": "19:30", "instrutor": "Rodrigo Campos" }
+      ],
+      "descricao": "Pipelines de dados em larga escala: ingestão com Kafka, processamento batch e streaming com Spark, data lakes e lakehouse com Delta Lake.",
+      "certificado": true
+    },
+    {
+      "id": 11,
+      "nome": "TypeScript para Desenvolvedores JavaScript",
+      "tecnologia": "TypeScript",
+      "nivel": "Básico",
+      "numero_de_modulos": 5,
+      "xp_total": 2100,
+      "carga_horaria_total_horas": 15,
+      "badges_disponiveis": [
+        { "nome": "TypeScript Starter", "tipo": "conclusao", "raridade": "comum" },
+        { "nome": "Type-Safe Dev", "tipo": "desafio", "raridade": "incomum" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso gratuito ao módulo de NestJS ao concluir", "validade": "2027-05-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "TypeScript: tipos, interfaces e genéricos na prática", "data": "2027-01-30", "horario": "19:00", "instrutor": "Vanessa Torres" }
+      ],
+      "descricao": "Migre seus projetos JavaScript para TypeScript com tipagem estática, interfaces, generics, decorators e integração com frameworks modernos.",
+      "certificado": true
+    },
+    {
+      "id": 12,
+      "nome": "Desenvolvimento de APIs com Spring Boot",
+      "tecnologia": "Java / Spring Boot / Maven",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 10,
+      "xp_total": 6500,
+      "carga_horaria_total_horas": 48,
+      "badges_disponiveis": [
+        { "nome": "Spring Initializr", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "RESTful Architect", "tipo": "desafio", "raridade": "raro" },
+        { "nome": "Java Champion DIO", "tipo": "projeto", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "Certificado co-branded com parceiro Bradesco Tech", "validade": "2027-12-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Spring Boot + JPA: CRUD completo em 90 min", "data": "2027-02-06", "horario": "19:30", "instrutor": "Luciana Freitas" },
+        { "titulo": "Segurança com Spring Security e JWT", "data": "2027-03-14", "horario": "20:00", "instrutor": "Luciana Freitas" }
+      ],
+      "descricao": "Construa microsserviços robustos com Spring Boot, JPA/Hibernate, Spring Security, testes automatizados e deploy em containers.",
+      "certificado": true
+    },
+    {
+      "id": 13,
+      "nome": "Ciência de Dados com R",
+      "tecnologia": "R / Tidyverse / ggplot2",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 8,
+      "xp_total": 5400,
+      "carga_horaria_total_horas": 40,
+      "badges_disponiveis": [
+        { "nome": "R Data Analyst", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "Visualization Wizard", "tipo": "desafio", "raridade": "raro" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso a datasets exclusivos do parceiro Nubank para projetos", "validade": "2027-07-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Análise exploratória de dados com dplyr e ggplot2", "data": "2027-02-16", "horario": "19:00", "instrutor": "Prof. Helena Vieira" },
+        { "titulo": "Modelos estatísticos com R: da teoria à prática", "data": "2027-04-02", "horario": "20:00", "instrutor": "Prof. Helena Vieira" }
+      ],
+      "descricao": "Análise e visualização de dados com R: Tidyverse, ggplot2, modelagem estatística, relatórios com R Markdown e Shiny dashboards.",
+      "certificado": true
+    },
+    {
+      "id": 14,
+      "nome": "Blockchain e Web3 com Solidity",
+      "tecnologia": "Solidity / Ethereum / Hardhat",
+      "nivel": "Avançado",
+      "numero_de_modulos": 9,
+      "xp_total": 8200,
+      "carga_horaria_total_horas": 54,
+      "badges_disponiveis": [
+        { "nome": "Blockchain Builder", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Smart Contract Dev", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "DeFi Pioneer", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "NFT exclusivo na rede Polygon para concluintes da trilha", "validade": "2027-11-30" }
+      ],
+      "acesso_vitalicio": false,
+      "lives_ao_vivo": [
+        { "titulo": "Seu primeiro smart contract em Solidity", "data": "2027-02-24", "horario": "20:00", "instrutor": "Bruno Hashimoto" },
+        { "titulo": "DeFi: construindo uma exchange descentralizada", "data": "2027-04-08", "horario": "19:30", "instrutor": "Bruno Hashimoto" }
+      ],
+      "descricao": "Fundamentos de blockchain, Ethereum, smart contracts com Solidity, testes com Hardhat, NFTs, DeFi e integração com MetaMask.",
+      "certificado": true
+    },
+    {
+      "id": 15,
+      "nome": "UX/UI Design para Desenvolvedores",
+      "tecnologia": "Figma / Design Systems / CSS",
+      "nivel": "Básico",
+      "numero_de_modulos": 6,
+      "xp_total": 2800,
+      "carga_horaria_total_horas": 22,
+      "badges_disponiveis": [
+        { "nome": "Design Thinker", "tipo": "conclusao", "raridade": "comum" },
+        { "nome": "Figma Creator", "tipo": "desafio", "raridade": "incomum" }
+      ],
+      "promocoes": [
+        { "descricao": "Template kit de design system gratuito no Figma Community", "validade": "2027-06-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Prototipagem rápida com Figma ao vivo", "data": "2027-01-27", "horario": "19:00", "instrutor": "Mariana Duarte" },
+        { "titulo": "Design System do zero: tokens, componentes e documentação", "data": "2027-03-08", "horario": "19:30", "instrutor": "Mariana Duarte" }
+      ],
+      "descricao": "Princípios de UX, wireframes, prototipagem no Figma, design systems, acessibilidade e handoff para desenvolvedores.",
+      "certificado": true
+    },
+    {
+      "id": 16,
+      "nome": "Microsserviços com .NET e C#",
+      "tecnologia": ".NET 8 / C# / gRPC / RabbitMQ",
+      "nivel": "Avançado",
+      "numero_de_modulos": 11,
+      "xp_total": 8900,
+      "carga_horaria_total_horas": 60,
+      "badges_disponiveis": [
+        { "nome": ".NET Architect", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Microservices Master", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "Event-Driven Expert", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso gratuito ao curso de Azure Functions para concluintes", "validade": "2027-08-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Microsserviços com .NET 8: projeto do zero", "data": "2027-02-12", "horario": "20:00", "instrutor": "Alexandre Pires" },
+        { "titulo": "Event Sourcing e CQRS com MassTransit", "data": "2027-04-10", "horario": "19:30", "instrutor": "Alexandre Pires" },
+        { "titulo": "Resiliência com Polly e Circuit Breaker", "data": "2027-05-15", "horario": "20:00", "instrutor": "Juliana Neves" }
+      ],
+      "descricao": "Arquitetura de microsserviços com .NET 8, comunicação via gRPC e RabbitMQ, CQRS, Event Sourcing, deploy no Azure e Kubernetes.",
+      "certificado": true
+    },
+    {
+      "id": 17,
+      "nome": "Fundamentos de Lógica de Programação",
+      "tecnologia": "Pseudocódigo / Portugol / C",
+      "nivel": "Básico",
+      "numero_de_modulos": 5,
+      "xp_total": 1800,
+      "carga_horaria_total_horas": 12,
+      "badges_disponiveis": [
+        { "nome": "Logic Thinker", "tipo": "conclusao", "raridade": "comum" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso gratuito à trilha de Python ao concluir", "validade": "2027-03-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Lógica de programação do absoluto zero", "data": "2027-01-08", "horario": "19:00", "instrutor": "Prof. Roberto Siqueira" }
+      ],
+      "descricao": "Pensamento computacional, algoritmos, fluxogramas, estruturas de decisão e repetição. Ideal para quem nunca programou.",
+      "certificado": true
+    },
+    {
+      "id": 18,
+      "nome": "Cloud Native com Google Cloud Platform",
+      "tecnologia": "GCP / Terraform / Kubernetes",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 10,
+      "xp_total": 7400,
+      "carga_horaria_total_horas": 50,
+      "badges_disponiveis": [
+        { "nome": "GCP Associate DIO", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Terraform Practitioner", "tipo": "desafio", "raridade": "raro" },
+        { "nome": "GKE Operator", "tipo": "projeto", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "USD 300 em créditos GCP para os 500 primeiros inscritos", "validade": "2027-04-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "GCP do zero: IAM, Compute e Storage", "data": "2027-02-20", "horario": "19:30", "instrutor": "Fábio Monteiro" },
+        { "titulo": "Infraestrutura como código com Terraform e GCP", "data": "2027-03-28", "horario": "20:00", "instrutor": "Fábio Monteiro" }
+      ],
+      "descricao": "Arquitetura cloud-native no GCP: Cloud Run, GKE, BigQuery, Pub/Sub, Cloud Functions e provisionamento com Terraform.",
+      "certificado": true
+    },
+    {
+      "id": 19,
+      "nome": "Desenvolvimento de Jogos com Unity",
+      "tecnologia": "Unity / C# / Game Design",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 12,
+      "xp_total": 7000,
+      "carga_horaria_total_horas": 56,
+      "badges_disponiveis": [
+        { "nome": "Game Creator", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "Level Designer", "tipo": "desafio", "raridade": "raro" },
+        { "nome": "Published Dev", "tipo": "projeto", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "Asset pack exclusivo avaliado em R$ 200 para projetos da trilha", "validade": "2027-06-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Seu primeiro jogo 2D em Unity em 2 horas", "data": "2027-01-24", "horario": "14:00", "instrutor": "Leonardo Moraes" },
+        { "titulo": "Física e colisões: como fazer parecer real", "data": "2027-03-07", "horario": "19:30", "instrutor": "Leonardo Moraes" },
+        { "titulo": "Build e publicação de jogo na itch.io ao vivo", "data": "2027-04-18", "horario": "20:00", "instrutor": "Nathalia Ramos" }
+      ],
+      "descricao": "Game design, física, animações, inteligência artificial de NPCs, UI de jogo, publicação na Play Store e itch.io com Unity.",
+      "certificado": true
+    },
+    {
+      "id": 20,
+      "nome": "Análise de Dados com Power BI",
+      "tecnologia": "Power BI / DAX / SQL",
+      "nivel": "Básico",
+      "numero_de_modulos": 7,
+      "xp_total": 3200,
+      "carga_horaria_total_horas": 24,
+      "badges_disponiveis": [
+        { "nome": "BI Analyst", "tipo": "conclusao", "raridade": "comum" },
+        { "nome": "DAX Formula Expert", "tipo": "desafio", "raridade": "incomum" }
+      ],
+      "promocoes": [
+        { "descricao": "Template de dashboard financeiro exclusivo para concluintes", "validade": "2027-05-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Power BI do zero: seu primeiro relatório interativo", "data": "2027-01-16", "horario": "19:00", "instrutor": "Sandra Mello" },
+        { "titulo": "DAX avançado: medidas calculadas e KPIs", "data": "2027-03-04", "horario": "20:00", "instrutor": "Sandra Mello" }
+      ],
+      "descricao": "Criação de dashboards interativos, modelagem de dados, fórmulas DAX, integração com Excel e publicação no Power BI Service.",
+      "certificado": true
+    },
+    {
+      "id": 21,
+      "nome": "Kotlin para Android",
+      "tecnologia": "Kotlin / Android Studio / Jetpack Compose",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 10,
+      "xp_total": 6600,
+      "carga_horaria_total_horas": 48,
+      "badges_disponiveis": [
+        { "nome": "Android Developer", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "Compose UI Master", "tipo": "desafio", "raridade": "raro" },
+        { "nome": "Play Store Publisher", "tipo": "projeto", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "Conta Google Play Developer gratuita (valor USD 25) para concluintes", "validade": "2027-08-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Jetpack Compose: UI declarativa do zero", "data": "2027-02-04", "horario": "19:30", "instrutor": "Gustavo Almeida" },
+        { "titulo": "Coroutines e Flow: async na prática", "data": "2027-03-22", "horario": "20:00", "instrutor": "Gustavo Almeida" }
+      ],
+      "descricao": "Desenvolvimento Android moderno com Kotlin, Jetpack Compose, Room, ViewModel, Hilt e publicação na Google Play.",
+      "certificado": true
+    },
+    {
+      "id": 22,
+      "nome": "Deep Learning com TensorFlow e Keras",
+      "tecnologia": "Python / TensorFlow / Keras",
+      "nivel": "Avançado",
+      "numero_de_modulos": 11,
+      "xp_total": 9200,
+      "carga_horaria_total_horas": 62,
+      "badges_disponiveis": [
+        { "nome": "Neural Network Builder", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "CNN Specialist", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "AI Researcher", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso a GPU A100 por 50 horas no Google Colab Pro via parceria", "validade": "2027-07-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Redes neurais do zero sem frameworks", "data": "2027-02-18", "horario": "20:00", "instrutor": "Dra. Isabela Cunha" },
+        { "titulo": "Transfer Learning com ResNet e EfficientNet", "data": "2027-03-30", "horario": "19:30", "instrutor": "Dra. Isabela Cunha" },
+        { "titulo": "NLP com Transformers: BERT e fine-tuning", "data": "2027-05-10", "horario": "20:00", "instrutor": "Pedro Vilaça" }
+      ],
+      "descricao": "Redes neurais profundas: MLP, CNNs, RNNs, LSTMs, Transformers, transfer learning, NLP e visão computacional com TensorFlow 2.",
+      "certificado": true
+    },
+    {
+      "id": 23,
+      "nome": "Infraestrutura com Linux e Shell Script",
+      "tecnologia": "Linux / Bash / Systemd",
+      "nivel": "Básico",
+      "numero_de_modulos": 6,
+      "xp_total": 2600,
+      "carga_horaria_total_horas": 20,
+      "badges_disponiveis": [
+        { "nome": "Linux User", "tipo": "conclusao", "raridade": "comum" },
+        { "nome": "Shell Scripter", "tipo": "desafio", "raridade": "incomum" }
+      ],
+      "promocoes": [
+        { "descricao": "VM Linux gratuita no Azure por 30 dias para laboratórios", "validade": "2027-04-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Linux na prática: sobrevivendo no terminal", "data": "2027-01-13", "horario": "19:00", "instrutor": "Wagner Santos" },
+        { "titulo": "Shell Script: automatizando tarefas do dia a dia", "data": "2027-02-27", "horario": "20:00", "instrutor": "Wagner Santos" }
+      ],
+      "descricao": "Administração Linux: filesystem, permissões, processos, rede, Bash scripting, cron jobs, Systemd e hardening básico.",
+      "certificado": true
+    },
+    {
+      "id": 24,
+      "nome": "Arquitetura de Software: Padrões e Boas Práticas",
+      "tecnologia": "Design Patterns / SOLID / DDD",
+      "nivel": "Avançado",
+      "numero_de_modulos": 8,
+      "xp_total": 7800,
+      "carga_horaria_total_horas": 44,
+      "badges_disponiveis": [
+        { "nome": "SOLID Practitioner", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Pattern Architect", "tipo": "desafio", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "E-book exclusivo \"Clean Architecture na Prática\" em PDF", "validade": "2027-12-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "SOLID na prática com código real", "data": "2027-02-26", "horario": "20:00", "instrutor": "Renato Braga" },
+        { "titulo": "Domain-Driven Design: modelando o domínio", "data": "2027-04-16", "horario": "19:30", "instrutor": "Renata Braga" }
+      ],
+      "descricao": "Padrões de projeto GOF, princípios SOLID, Clean Architecture, DDD, testes de unidade e integração e refatoração de código legado.",
+      "certificado": true
+    },
+    {
+      "id": 25,
+      "nome": "Carreira em Tech: Soft Skills e Empregabilidade",
+      "tecnologia": "Desenvolvimento Pessoal / LinkedIn / GitHub",
+      "nivel": "Básico",
+      "numero_de_modulos": 5,
+      "xp_total": 1500,
+      "carga_horaria_total_horas": 10,
+      "badges_disponiveis": [
+        { "nome": "Career Starter", "tipo": "conclusao", "raridade": "comum" }
+      ],
+      "promocoes": [
+        { "descricao": "Revisão de currículo gratuita por especialista de RH parceiro", "validade": "2027-06-30" },
+        { "descricao": "Acesso à feira de empregos virtual DIO Jobs", "validade": "2027-12-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Como montar um LinkedIn que atrai recrutadores", "data": "2027-01-11", "horario": "19:00", "instrutor": "Carla Medeiros" },
+        { "titulo": "Entrevista técnica: o que esperar e como se preparar", "data": "2027-02-15", "horario": "20:00", "instrutor": "Carla Medeiros" }
+      ],
+      "descricao": "Comunicação, trabalho em equipe, gestão do tempo, construção de portfólio no GitHub e estratégias para conquistar a primeira vaga em tech.",
+      "certificado": true
+    },
+    {
+      "id": 26,
+      "nome": "Visão Computacional com OpenCV e YOLO",
+      "tecnologia": "Python / OpenCV / YOLOv8",
+      "nivel": "Avançado",
+      "numero_de_modulos": 9,
+      "xp_total": 8600,
+      "carga_horaria_total_horas": 52,
+      "badges_disponiveis": [
+        { "nome": "Computer Vision Initiate", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Object Detection Specialist", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "Real-Time Vision Builder", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "Dataset rotulado exclusivo para projetos de detecção de objetos", "validade": "2027-09-30" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "OpenCV do zero: processamento de imagens em Python", "data": "2027-03-02", "horario": "19:30", "instrutor": "Dr. Paulo Magalhães" },
+        { "titulo": "Detecção de objetos em tempo real com YOLOv8", "data": "2027-04-20", "horario": "20:00", "instrutor": "Dr. Paulo Magalhães" }
+      ],
+      "descricao": "Processamento de imagens, detecção e segmentação de objetos com OpenCV e YOLOv8, rastreamento, face recognition e deploy em edge devices.",
+      "certificado": true
+    },
+    {
+      "id": 27,
+      "nome": "React Native: Apps Multiplataforma",
+      "tecnologia": "React Native / Expo / TypeScript",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 9,
+      "xp_total": 6200,
+      "carga_horaria_total_horas": 44,
+      "badges_disponiveis": [
+        { "nome": "RN Developer", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "Expo Expert", "tipo": "desafio", "raridade": "raro" }
+      ],
+      "promocoes": [
+        { "descricao": "Template de app de delivery para portfólio disponível exclusivamente", "validade": "2027-07-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "React Native + Expo: app do zero em 2h", "data": "2027-02-22", "horario": "14:00", "instrutor": "Ana Beatriz Rocha" },
+        { "titulo": "Navegação com Expo Router e autenticação", "data": "2027-04-06", "horario": "19:30", "instrutor": "Ana Beatriz Rocha" }
+      ],
+      "descricao": "Criação de apps iOS e Android com React Native e Expo, React Navigation, integração com APIs REST, Firebase e publicação nas lojas.",
+      "certificado": true
+    },
+    {
+      "id": 28,
+      "nome": "MLOps: Produtizando Modelos de Machine Learning",
+      "tecnologia": "MLflow / Kubeflow / Python / Docker",
+      "nivel": "Avançado",
+      "numero_de_modulos": 10,
+      "xp_total": 9100,
+      "carga_horaria_total_horas": 60,
+      "badges_disponiveis": [
+        { "nome": "MLOps Engineer", "tipo": "conclusao", "raridade": "raro" },
+        { "nome": "Model Registry Master", "tipo": "desafio", "raridade": "épico" },
+        { "nome": "AI Platform Architect", "tipo": "projeto", "raridade": "lendário" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso gratuito ao curso de Vertex AI da parceria Google + DIO", "validade": "2027-10-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "MLflow na prática: tracking, registry e serving", "data": "2027-03-16", "horario": "20:00", "instrutor": "Dra. Camila Roque" },
+        { "titulo": "Pipelines de ML com Kubeflow no GKE", "data": "2027-05-02", "horario": "19:30", "instrutor": "Dra. Camila Roque" },
+        { "titulo": "Monitoramento de modelos em produção com Evidently AI", "data": "2027-06-12", "horario": "20:00", "instrutor": "Victor Prado" }
+      ],
+      "descricao": "Leve seus modelos de ML para produção: versionamento com MLflow, pipelines com Kubeflow, feature stores, monitoramento e A/B testing.",
+      "certificado": true
+    },
+    {
+      "id": 29,
+      "nome": "Desenvolvimento Back-end com Go",
+      "tecnologia": "Go (Golang) / Gin / PostgreSQL",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 9,
+      "xp_total": 6900,
+      "carga_horaria_total_horas": 46,
+      "badges_disponiveis": [
+        { "nome": "Gopher Developer", "tipo": "conclusao", "raridade": "incomum" },
+        { "nome": "Concurrency Expert", "tipo": "desafio", "raridade": "raro" },
+        { "nome": "High-Performance API", "tipo": "projeto", "raridade": "épico" }
+      ],
+      "promocoes": [
+        { "descricao": "Acesso ao grupo exclusivo de vagas remotas em Go no Slack da comunidade", "validade": "2027-12-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "Go do zero: sintaxe, goroutines e channels", "data": "2027-02-10", "horario": "20:00", "instrutor": "Henrique Fonseca" },
+        { "titulo": "API RESTful com Gin, GORM e JWT em Go", "data": "2027-03-26", "horario": "19:30", "instrutor": "Henrique Fonseca" }
+      ],
+      "descricao": "Programação back-end com Go: concorrência com goroutines e channels, APIs com Gin, ORM com GORM, testes e deploy em container.",
+      "certificado": true
+    },
+    {
+      "id": 30,
+      "nome": "Fundamentos de Redes de Computadores",
+      "tecnologia": "TCP/IP / Wireshark / Cisco Packet Tracer",
+      "nivel": "Básico",
+      "numero_de_modulos": 7,
+      "xp_total": 2900,
+      "carga_horaria_total_horas": 24,
+      "badges_disponiveis": [
+        { "nome": "Network Fundamentals", "tipo": "conclusao", "raridade": "comum" },
+        { "nome": "Packet Analyst", "tipo": "desafio", "raridade": "incomum" }
+      ],
+      "promocoes": [
+        { "descricao": "Simulado gratuito para a certificação CompTIA Network+", "validade": "2027-05-31" }
+      ],
+      "acesso_vitalicio": true,
+      "lives_ao_vivo": [
+        { "titulo": "TCP/IP e subnetting: de uma vez por todas", "data": "2027-01-20", "horario": "19:00", "instrutor": "Prof. Cláudio Barros" },
+        { "titulo": "Wireshark na prática: analisando pacotes reais", "data": "2027-03-10", "horario": "20:00", "instrutor": "Prof. Cláudio Barros" }
+      ],
+      "descricao": "Modelo OSI, protocolos TCP/IP, endereçamento IPv4/IPv6, subnetting, DNS, DHCP, HTTP/S, análise de tráfego com Wireshark e simulação com Packet Tracer.",
+      "certificado": true
+    }
+  ]
+}
